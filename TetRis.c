@@ -1,16 +1,15 @@
 #include "MainGameAlgorithm.h"
 
+int main(void){
 
+    pt_init();
+    atexit(pt_cleanup);
 
-void main (void)
-{
     welcome();
 
-    while(game())
-    {
+    while (game())
         ;
-    }
-    
+
+    pt_cleanup();
+    return 0;
 }
-
-

@@ -1,0 +1,394 @@
+<mxfile host="app.diagrams.net" modified="2023-12-13T16:19:37.782Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0" etag="Ak8FK2nbtaVsOhJbMoji" version="22.1.8" type="device">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="2260" dy="3702" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-0" target="dpZ8RaAIg4L9VVBg5qpJ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-0" value="شروع" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="40" y="-80" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-2" target="dpZ8RaAIg4L9VVBg5qpJ-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-2" value="صفحه خوش‌آمد گویی" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="160" y="-70" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-4" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="370" y="-231" width="60" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-7" target="dpZ8RaAIg4L9VVBg5qpJ-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="582.0000000000002" y="-142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-7" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;خوش‌آمد‌گویی و راهنمای اولیه بازی&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="479" y="-251" width="202" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-20" target="dpZ8RaAIg4L9VVBg5qpJ-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="-31" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-10" target="dpZ8RaAIg4L9VVBg5qpJ-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-10" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;چاپ صفحه خام و سفید بازی&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="480" y="5" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-12" value="&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;چاپ بخش امتیازات&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;score = 0&lt;br style=&quot;font-size: 16px;&quot;&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="500" y="101" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-14" target="dpZ8RaAIg4L9VVBg5qpJ-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-14" value="فرود آمدن شکل تصادفی بازی" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="160" y="370" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-16" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="365" y="204" width="70" height="388" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-17" target="dpZ8RaAIg4L9VVBg5qpJ-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-17" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;انتخاب رندوم شکل از شکل‌های پیش‌فرض&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;br style=&quot;font-size: 16px;&quot;&gt;&lt;/font&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="461" y="199" width="238" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-20" value="&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;شروع بازی و دریافت کلید شروع بازی&lt;font style=&quot;font-size: 16px;&quot;&gt; (.)&lt;br style=&quot;font-size: 16px;&quot;&gt;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="440" y="-141" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-20" target="dpZ8RaAIg4L9VVBg5qpJ-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="-31" />
+              <mxPoint x="800" y="-31" />
+              <mxPoint x="800" y="-86" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-24" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="730" y="-71" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-26" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="496" y="-32" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-28" target="dpZ8RaAIg4L9VVBg5qpJ-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-28" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;انتخاب رندوم بلوکی از ردیف اول صفحه اول بازی برای چاپ &lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="420" y="301" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-34" target="dpZ8RaAIg4L9VVBg5qpJ-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-34" target="dpZ8RaAIg4L9VVBg5qpJ-132">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1440" y="465" />
+              <mxPoint x="1440" y="1874" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-34" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;اگر بلوک پر باشد&lt;/font&gt;" style="rhombus;whiteSpace=wrap;html=1;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="500" y="400" width="160" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-39" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;چاپ کردن شکل روی صفحه بازی&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="470" y="563" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-41" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="604" y="523" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-42" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="697" y="420" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-95" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-43" target="dpZ8RaAIg4L9VVBg5qpJ-94">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-43" value="حرکت شکل" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="160" y="914" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-45" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="364" y="639" width="70" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-47" value="&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;آیا بلوک پایین تر‌از شکل&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp;ازصفحه بازی خالی است؟&lt;/font&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="750" y="984" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-48" target="dpZ8RaAIg4L9VVBg5qpJ-66">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="1166" />
+              <mxPoint x="1300" y="659" />
+              <mxPoint x="1080" y="659" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-124" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-48" target="dpZ8RaAIg4L9VVBg5qpJ-113">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="831" y="1260" />
+              <mxPoint x="1350" y="1260" />
+              <mxPoint x="1350" y="600" />
+              <mxPoint x="850" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-48" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;شکل یک ردیف به پایین حرکت می‌کند&lt;br style=&quot;font-size: 16px;&quot;&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="711" y="1136" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-60" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="732" />
+              <mxPoint x="460" y="998" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-146" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#dae8fc;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-60" target="dpZ8RaAIg4L9VVBg5qpJ-145">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-60" value="Press Key (A)?" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="518" y="692" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-119" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-63" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="579" y="971" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-63" value="شکل یک ستون در صفحه بازی به سمت چپ انتقال می‌یابد" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="489" y="900" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-65" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" source="dpZ8RaAIg4L9VVBg5qpJ-66" target="dpZ8RaAIg4L9VVBg5qpJ-67" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-66" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="968.9999999999998" y="998" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1240" y="732" />
+              <mxPoint x="1240" y="998" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-142" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-66" target="dpZ8RaAIg4L9VVBg5qpJ-141">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-66" value="Press Key (D)?" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="1000" y="692" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-67" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="971" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-67" value="شکل یک ستون در صفحه بازی به سمت راست انتقال می‌یابد" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="990" y="900" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-74" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="450" y="692" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-75" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="1190" y="692" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-76" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="609" y="763" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-77" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="1090" y="863" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-79" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="880" y="1094" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-48" target="dpZ8RaAIg4L9VVBg5qpJ-60">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="691" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="440" y="1166" />
+              <mxPoint x="440" y="659" />
+              <mxPoint x="598" y="659" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-91" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ادامه برنامه&lt;br&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#FFFFFF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="450" y="1196" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-92" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="697" y="1068" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-109" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-94" target="dpZ8RaAIg4L9VVBg5qpJ-108">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-94" value="امتیازگیری" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="190" y="1478" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-96" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="365" y="1291" width="70" height="359" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-101" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-99" target="dpZ8RaAIg4L9VVBg5qpJ-100">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-99">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="1640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-99" value="&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;آیا پس از توقف شکل&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;ردیفی از صفحه بازی پر شده است؟&lt;/font&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="469" y="1268" width="225" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-103" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-100" target="dpZ8RaAIg4L9VVBg5qpJ-102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-100" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;آن ردیف حذف شود&lt;/font&gt;" style="whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="521" y="1459" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-102" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;تمام ردیف‌های بالای آن ردیف را به یک ردیف پایین آورده &lt;/font&gt;" style="whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="471" y="1560" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-105" value="بله" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="501" y="1418" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-106" value="خیر" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="677.75" y="1680" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-107" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ادامه برنامه&lt;br&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="772" y="1590" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-139" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-108" target="dpZ8RaAIg4L9VVBg5qpJ-138">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-108" value="باخت" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="185" y="1750" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-110" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="364" y="1665" width="70" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-115" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-113" target="dpZ8RaAIg4L9VVBg5qpJ-114">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-157" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-113" target="dpZ8RaAIg4L9VVBg5qpJ-156">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-162" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-113">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="770" y="840" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="770" y="740" />
+              <mxPoint x="770" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-113" value="Press Key (Space)?" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="770" y="650" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-114" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-114" value="شکل 90 درجه در جهت عقربه های ساعت میچرخد" style="whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="780" y="874" width="140" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-122" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="772" y="721" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-123" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.582;entryY=-0.014;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-47" target="dpZ8RaAIg4L9VVBg5qpJ-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-129" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-127">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="518.6956521739132" y="1240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-127" value="حرکت شکل متوقف شود" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="489" y="1054" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-133" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-131" target="dpZ8RaAIg4L9VVBg5qpJ-132">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-135" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-131" target="dpZ8RaAIg4L9VVBg5qpJ-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1480" y="235.55555555555554" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1480" y="1720" />
+              <mxPoint x="1480" y="229" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-131" value="&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;آیا در ردیف اول صفحه بازی&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;بلوکی پر شده است؟&lt;/font&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="485.25" y="1650" width="192.5" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-132" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;دادن پیغام باخت به بازیکن&lt;br style=&quot;font-size: 14px;&quot;&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;fontSize=14;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="496" y="1844" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-134" value="بله" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="510" y="1800" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-136" value="خیر" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#FFFFFF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="697" y="1310" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-138" value="پایان" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;strokeColor=#66B2FF;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="220" y="1880" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-141" value="آیا سمت راست شکل به اندازه یک ستون خالی است؟" style="rhombus;whiteSpace=wrap;html=1;fontSize=13;fontFamily=YAS;strokeColor=#66B2FF;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="950" y="792" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-143" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="1010" y="762" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-144" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-143" target="dpZ8RaAIg4L9VVBg5qpJ-143">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-151" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="729" y="680" as="targetPoint" />
+            <mxPoint x="727" y="835" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="770" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-145" value="آیا سمت چپ شکل به اندازه یک ستون خالی است؟" style="rhombus;whiteSpace=wrap;html=1;fontSize=14;fontFamily=YAS;strokeColor=#66B2FF;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="468" y="795" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-148" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.607;entryY=0.01;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-145" target="dpZ8RaAIg4L9VVBg5qpJ-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-152" value="اجرای دوباره تابع حرکت" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="680" y="650" width="117.75" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-153" value="اجرای دوباره تابع حرکت" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="920" y="650" width="117.75" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-154" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.994;entryY=0.195;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-47" target="dpZ8RaAIg4L9VVBg5qpJ-127">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-164" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-156">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="840" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="930" y="791" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-156" value="آیا امکان چرخش هست؟" style="rhombus;whiteSpace=wrap;html=1;fontSize=16;fontFamily=YAS;strokeColor=#66B2FF;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="780" y="751" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-158" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;بله&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;fontSize=16;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="600" y="863" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-159" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="720" y="795" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-160" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.895;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#66B2FF;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="dpZ8RaAIg4L9VVBg5qpJ-141" target="dpZ8RaAIg4L9VVBg5qpJ-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dpZ8RaAIg4L9VVBg5qpJ-161" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;خیر&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=YAS;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DYAS;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="910" y="795" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

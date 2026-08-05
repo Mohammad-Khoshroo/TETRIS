@@ -1,15 +1,16 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <conio.h>
-#include <windows.h>
+// #include <conio.h>
+// #include <windows.h>
+#include "Portable.h"
 
 // print everighing in page ground game and another things
 
-int printerbeta(int *score, char ground[16][24])
+int printerbeta(int* score, char ground[16][24])
 {
     // print page
 
-    system("cls");
+    pt_clear_screen();
     printf("\n\n\n\n\n\n\n");
 
     for (int i = 0; i < 16; ++i)
@@ -27,30 +28,30 @@ int printerbeta(int *score, char ground[16][24])
     printf("\t\t\t\t\t\t\t\t Score = %d\n\n", *score);
 }
 
-int printer(int *score, char ground[16][24], int NextShapeNum)
+int printer(int* score, char ground[16][24], int NextShapeNum)
 {
 
     const char shape1_1[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     const char shape2_1[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     const char shape3_1[2][6] =
-        {
-            {' ', ' ', '[', ']', ' ', ' '},
-            {'[', ']', '[', ']', '[', ']'}};
+    {
+        {' ', ' ', '[', ']', ' ', ' '},
+        {'[', ']', '[', ']', '[', ']'} };
 
     const char shape4_1[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     // print page
 
-    system("cls");
+    pt_clear_screen();
     printf("\n\n\n\n\n\n\n");
 
     for (int i = 0; i < 16; ++i)
@@ -136,35 +137,35 @@ int printer(int *score, char ground[16][24], int NextShapeNum)
     }
 }
 
-int throwrshape(int *speed, int *score, int ShapeNum, char ground[16][24])
+int throwrshape(int* speed, int* score, int ShapeNum, char ground[16][24])
 {
 
     // Shapes Array
 
     const char shape1_1[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     const char shape2_1[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     const char shape3_1[2][6] =
-        {
-            {' ', ' ', '[', ']', ' ', ' '},
-            {'[', ']', '[', ']', '[', ']'}};
+    {
+        {' ', ' ', '[', ']', ' ', ' '},
+        {'[', ']', '[', ']', '[', ']'} };
 
     const char shape4_1[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     // Center of Shapes
 
-    int center1_1[2] = {0, 11};
-    int center2_1[2] = {0, 11};
-    int center3_1[2] = {1, 11};
-    int center4_1[2] = {0, 11};
+    int center1_1[2] = { 0, 11 };
+    int center2_1[2] = { 0, 11 };
+    int center3_1[2] = { 1, 11 };
+    int center4_1[2] = { 0, 11 };
 
     switch (ShapeNum)
     {
@@ -199,7 +200,7 @@ int throwrshape(int *speed, int *score, int ShapeNum, char ground[16][24])
 
             // Time delay for player reaction
 
-            Sleep(*speed);
+            pt_sleep_ms(*speed);
 
             return 1;
         }
@@ -230,7 +231,7 @@ int throwrshape(int *speed, int *score, int ShapeNum, char ground[16][24])
 
             printerbeta(score, ground);
 
-            Sleep(*speed);
+            pt_sleep_ms(*speed);
 
             return 1;
         }
@@ -260,7 +261,7 @@ int throwrshape(int *speed, int *score, int ShapeNum, char ground[16][24])
 
             printerbeta(score, ground);
 
-            Sleep(*speed);
+            pt_sleep_ms(*speed);
 
             return 1;
         }
@@ -290,7 +291,7 @@ int throwrshape(int *speed, int *score, int ShapeNum, char ground[16][24])
 
             printerbeta(score, ground);
 
-            Sleep(*speed);
+            pt_sleep_ms(*speed);
 
             return 1;
         }
@@ -301,86 +302,86 @@ int throwrshape(int *speed, int *score, int ShapeNum, char ground[16][24])
     }
 }
 
-int moveleft(int *speed, int ShapeNum, int RotateStatus, char ground[16][24], int *a, int *b, int *score, int NextShapeNum)
+int moveleft(int* speed, int ShapeNum, int RotateStatus, char ground[16][24], int* a, int* b, int* score, int NextShapeNum)
 {
     // shape1
 
     char shape1_1[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_2[4][2] =
-        {{'[', ']'},
-         {'[', ']'},
-         {'[', ']'},
-         {'[', ']'}};
+    { {'[', ']'},
+     {'[', ']'},
+     {'[', ']'},
+     {'[', ']'} };
 
     char shape1_3[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_4[4][2] =
-        {
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'}};
+    {
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'} };
 
     // shape2
 
     char shape2[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     // shape3
 
     char shape3_1[2][6] =
-        {
-            {' ', ' ', '[', ']', ' ', ' '},
-            {'[', ']', '[', ']', '[', ']'}};
+    {
+        {' ', ' ', '[', ']', ' ', ' '},
+        {'[', ']', '[', ']', '[', ']'} };
 
     char shape3_2[3][4] =
-        {
-            {'[', ']', ' ', ' '},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {'[', ']', ' ', ' '},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape3_3[2][6] =
-        {
-            {'[', ']', '[', ']', '[', ']'},
-            {' ', ' ', '[', ']', ' ', ' '}};
+    {
+        {'[', ']', '[', ']', '[', ']'},
+        {' ', ' ', '[', ']', ' ', ' '} };
 
     char shape3_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {' ', ' ', '[', ']'}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {' ', ' ', '[', ']'} };
 
     // shape4
 
     char shape4_1[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_2[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape4_3[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     // Time delay for player reaction
-    Sleep(*speed);
+    pt_sleep_ms(*speed);
 
     switch (ShapeNum)
     {
@@ -914,100 +915,100 @@ int moveleft(int *speed, int ShapeNum, int RotateStatus, char ground[16][24], in
     }
 }
 
-int moveright(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], int *a, int *b, int *score, int NextShapeNum)
+int moveright(int* speed, int ShapeNum, int* RotateStatus, char ground[16][24], int* a, int* b, int* score, int NextShapeNum)
 {
     // shape1
 
     char shape1_1[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_2[4][2] =
-        {{'[', ']'},
-         {'[', ']'},
-         {'[', ']'},
-         {'[', ']'}};
+    { {'[', ']'},
+     {'[', ']'},
+     {'[', ']'},
+     {'[', ']'} };
 
     char shape1_3[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_4[4][2] =
-        {
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'}};
+    {
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'} };
 
     // shape2
 
     char shape2_1[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_2[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_3[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_4[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     // shape3
 
     char shape3_1[2][6] =
-        {
-            {' ', ' ', '[', ']', ' ', ' '},
-            {'[', ']', '[', ']', '[', ']'}};
+    {
+        {' ', ' ', '[', ']', ' ', ' '},
+        {'[', ']', '[', ']', '[', ']'} };
 
     char shape3_2[3][4] =
-        {
-            {'[', ']', ' ', ' '},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {'[', ']', ' ', ' '},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape3_3[2][6] =
-        {
-            {'[', ']', '[', ']', '[', ']'},
-            {' ', ' ', '[', ']', ' ', ' '}};
+    {
+        {'[', ']', '[', ']', '[', ']'},
+        {' ', ' ', '[', ']', ' ', ' '} };
     char shape3_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {' ', ' ', '[', ']'}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {' ', ' ', '[', ']'} };
 
     // shape4
 
     char shape4_1[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_2[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape4_3[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     // Time delay for player reaction
-    Sleep(*speed);
+    pt_sleep_ms(*speed);
 
     switch (ShapeNum)
     {
@@ -1476,95 +1477,95 @@ int moveright(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], 
     }
 }
 
-int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], int(*a), int(*b), int(*score), int NextShapeNum)
+int rotation(int* speed, int ShapeNum, int* RotateStatus, char ground[16][24], int(*a), int(*b), int(*score), int NextShapeNum)
 {
 
     // shape1
     char shape1_1[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_2[4][2] =
-        {
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'}};
+    {
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'} };
 
     char shape1_3[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_4[4][2] =
-        {
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'}};
+    {
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'} };
 
     // shape2
     char shape2_1[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_2[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_3[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_4[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     // shape3
     char shape3_1[2][6] =
-        {
-            {' ', ' ', '[', ']', ' ', ' '},
-            {'[', ']', '[', ']', '[', ']'}};
+    {
+        {' ', ' ', '[', ']', ' ', ' '},
+        {'[', ']', '[', ']', '[', ']'} };
 
     char shape3_2[3][4] =
-        {
-            {'[', ']', ' ', ' '},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {'[', ']', ' ', ' '},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape3_3[2][6] =
-        {
-            {'[', ']', '[', ']', '[', ']'},
-            {' ', ' ', '[', ']', ' ', ' '}};
+    {
+        {'[', ']', '[', ']', '[', ']'},
+        {' ', ' ', '[', ']', ' ', ' '} };
     char shape3_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {' ', ' ', '[', ']'}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {' ', ' ', '[', ']'} };
 
     // shape4
     char shape4_1[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_2[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape4_3[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     switch (ShapeNum)
     {
@@ -1608,7 +1609,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus) = (*RotateStatus) + 1;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1656,7 +1657,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1701,7 +1702,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1746,7 +1747,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus) = 1;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1790,7 +1791,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1830,7 +1831,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1868,7 +1869,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1906,7 +1907,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus) = 1;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1954,7 +1955,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -1995,7 +1996,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -2037,7 +2038,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -2079,7 +2080,7 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 
                 (*RotateStatus) = 1;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -2102,12 +2103,12 @@ int rotation(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
 }
 
 // receive key in galme for moves
-int receiver(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], int *a, int *b, int *score, int *biabiroon, int NextShapeNum)
+int receiver(int* speed, int ShapeNum, int* RotateStatus, char ground[16][24], int* a, int* b, int* score, int* biabiroon, int NextShapeNum)
 {
-    while (kbhit())
+    while (pt_kbhit())
     {
         char input;
-        input = getch();
+        input = pt_getch();
         switch (input)
         {
         case 'a':
@@ -2147,97 +2148,97 @@ int receiver(int *speed, int ShapeNum, int *RotateStatus, char ground[16][24], i
     }
 }
 
-int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char ground[16][24], int *a, int *b, int *score)
+int move(int* speed, int NextShapeNum, int ShapeNum, int* RotateStatus, char ground[16][24], int* a, int* b, int* score)
 {
     // shape1
 
     char shape1_1[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_2[4][2] =
-        {{'[', ']'},
-         {'[', ']'},
-         {'[', ']'},
-         {'[', ']'}};
+    { {'[', ']'},
+     {'[', ']'},
+     {'[', ']'},
+     {'[', ']'} };
 
     char shape1_3[1][8] =
-        {'[', ']', '[', ']', '[', ']', '[', ']'};
+    { '[', ']', '[', ']', '[', ']', '[', ']' };
 
     char shape1_4[4][2] =
-        {
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'},
-            {'[', ']'}};
+    {
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'},
+        {'[', ']'} };
 
     // shape2
     char shape2_1[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_2[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_3[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     char shape2_4[2][4] =
-        {
-            {'[', ']', '[', ']'},
-            {'[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']'},
+        {'[', ']', '[', ']'} };
 
     // shape3
 
     char shape3_1[2][6] =
-        {
-            {' ', ' ', '[', ']', ' ', ' '},
-            {'[', ']', '[', ']', '[', ']'}};
+    {
+        {' ', ' ', '[', ']', ' ', ' '},
+        {'[', ']', '[', ']', '[', ']'} };
 
     char shape3_2[3][4] =
-        {
-            {'[', ']', ' ', ' '},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {'[', ']', ' ', ' '},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape3_3[2][6] =
-        {
-            {'[', ']', '[', ']', '[', ']'},
-            {' ', ' ', '[', ']', ' ', ' '}};
+    {
+        {'[', ']', '[', ']', '[', ']'},
+        {' ', ' ', '[', ']', ' ', ' '} };
 
     char shape3_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {' ', ' ', '[', ']'}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {' ', ' ', '[', ']'} };
 
     // shape4
 
     char shape4_1[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_2[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     char shape4_3[2][6] =
-        {
-            {'[', ']', '[', ']', ' ', ' '},
-            {' ', ' ', '[', ']', '[', ']'}};
+    {
+        {'[', ']', '[', ']', ' ', ' '},
+        {' ', ' ', '[', ']', '[', ']'} };
 
     char shape4_4[3][4] =
-        {
-            {' ', ' ', '[', ']'},
-            {'[', ']', '[', ']'},
-            {'[', ']', ' ', ' '}};
+    {
+        {' ', ' ', '[', ']'},
+        {'[', ']', '[', ']'},
+        {'[', ']', ' ', ' '} };
 
     int kolanbiabiroon = 1;
 
@@ -2252,10 +2253,10 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while (biabiroon == 1 &&
-                   (ground[(*a) + 1][(*b) + 4] == ' ') && (ground[(*a) + 1][(*b) + 5] == ' ') &&
-                   (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' '))
+                (ground[(*a) + 1][(*b) + 4] == ' ') && (ground[(*a) + 1][(*b) + 5] == ' ') &&
+                (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
+                (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' '))
             {
 
                 ground[*a][(*b) + 4] = ' ';
@@ -2277,14 +2278,14 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a) = (*a) + 1;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 1][(*b) + 4] == ' ') && (ground[(*a) + 1][(*b) + 5] == ' ') &&
-                      (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
+                    (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
+                    (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
+                    (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2304,7 +2305,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while (biabiroon == 1 &&
-                   (ground[(*a) + 3][*b] == ' ') && (ground[(*a) + 3][(*b) + 1] == ' '))
+                (ground[(*a) + 3][*b] == ' ') && (ground[(*a) + 3][(*b) + 1] == ' '))
             {
 
                 ground[(*a) - 1][(*b) + 0] = ' ';
@@ -2320,7 +2321,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -2334,9 +2335,9 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
             if (
                 !((ground[*a + 1][(*b) - 4] == ' ') && (ground[*a + 1][(*b) - 3] == ' ') &&
-                  (ground[*a + 1][(*b) - 2] == ' ') && (ground[*a + 1][(*b) - 1] == ' ') &&
-                  (ground[*a + 1][(*b) + 0] == ' ') && (ground[*a + 1][(*b) + 1] == ' ') &&
-                  (ground[*a + 1][(*b) + 2] == ' ') && (ground[*a + 1][(*b) + 3] == ' ')))
+                    (ground[*a + 1][(*b) - 2] == ' ') && (ground[*a + 1][(*b) - 1] == ' ') &&
+                    (ground[*a + 1][(*b) + 0] == ' ') && (ground[*a + 1][(*b) + 1] == ' ') &&
+                    (ground[*a + 1][(*b) + 2] == ' ') && (ground[*a + 1][(*b) + 3] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2348,10 +2349,10 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while (biabiroon == 1 &&
-                   (ground[*a + 1][(*b) - 4] == ' ') && (ground[*a + 1][(*b) - 3] == ' ') &&
-                   (ground[*a + 1][(*b) - 2] == ' ') && (ground[*a + 1][(*b) - 1] == ' ') &&
-                   (ground[*a + 1][(*b) + 0] == ' ') && (ground[*a + 1][(*b) + 1] == ' ') &&
-                   (ground[*a + 1][(*b) + 2] == ' ') && (ground[*a + 1][(*b) + 3] == ' '))
+                (ground[*a + 1][(*b) - 4] == ' ') && (ground[*a + 1][(*b) - 3] == ' ') &&
+                (ground[*a + 1][(*b) - 2] == ' ') && (ground[*a + 1][(*b) - 1] == ' ') &&
+                (ground[*a + 1][(*b) + 0] == ' ') && (ground[*a + 1][(*b) + 1] == ' ') &&
+                (ground[*a + 1][(*b) + 2] == ' ') && (ground[*a + 1][(*b) + 3] == ' '))
             {
 
                 ground[*a][(*b) - 4] = ' ';
@@ -2373,15 +2374,15 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (
                     !((ground[*a + 1][(*b) - 4] == ' ') && (ground[*a + 1][(*b) - 3] == ' ') &&
-                      (ground[*a + 1][(*b) - 2] == ' ') && (ground[*a + 1][(*b) - 1] == ' ') &&
-                      (ground[*a + 1][(*b) + 0] == ' ') && (ground[*a + 1][(*b) + 1] == ' ') &&
-                      (ground[*a + 1][(*b) + 2] == ' ') && (ground[*a + 1][(*b) + 3] == ' ')))
+                        (ground[*a + 1][(*b) - 2] == ' ') && (ground[*a + 1][(*b) - 1] == ' ') &&
+                        (ground[*a + 1][(*b) + 0] == ' ') && (ground[*a + 1][(*b) + 1] == ' ') &&
+                        (ground[*a + 1][(*b) + 2] == ' ') && (ground[*a + 1][(*b) + 3] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2401,7 +2402,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while (biabiroon == 1 &&
-                   (ground[*a + 2][*b] == ' ') && (ground[*a + 2][*b + 1] == ' '))
+                (ground[*a + 2][*b] == ' ') && (ground[*a + 2][*b + 1] == ' '))
             {
                 ground[*a - 2][((*b))] = ' ';
                 ground[*a - 2][((*b)) + 1] = ' ';
@@ -2416,7 +2417,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
@@ -2429,9 +2430,9 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 1][(*b) + 4] == ' ') && (ground[(*a) + 1][(*b) + 5] == ' ') &&
-                  (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
+                (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
+                (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2443,7 +2444,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
     if (ShapeNum == 2)
     {
         while ((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-               (ground[(*a) + 2][(*b) + 3] == ' ') && (ground[(*a) + 2][(*b) + 2] == ' '))
+            (ground[(*a) + 2][(*b) + 3] == ' ') && (ground[(*a) + 2][(*b) + 2] == ' '))
         {
             ground[(*a)][(*b) + 0] = ' ';
             ground[(*a)][(*b) + 1] = ' ';
@@ -2460,7 +2461,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
             (*a)++;
 
-            Sleep(*speed);
+            pt_sleep_ms(*speed);
 
             printer(score, ground, NextShapeNum);
             int biabiroon = 1;
@@ -2481,8 +2482,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
-                   (ground[(*a) + 1][(*b) - 1] == ' ') && (ground[(*a) + 1][(*b) - 2] == ' ') && biabiroon == 1)
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
+                (ground[(*a) + 1][(*b) - 1] == ' ') && (ground[(*a) + 1][(*b) - 2] == ' ') && biabiroon == 1)
             {
 
                 ground[(*a) + 0][(*b) - 1] = ' ';
@@ -2502,13 +2503,13 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
                 }
 
                 (*a)++;
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
-                      (ground[(*a) + 1][(*b) - 1] == ' ') && (ground[(*a) + 1][(*b) - 2] == ' ')))
+                    (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
+                    (ground[(*a) + 1][(*b) - 1] == ' ') && (ground[(*a) + 1][(*b) - 2] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2517,7 +2518,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 3] == ' ') && (ground[(*a) + 1][(*b) + 2] == ' ')))
+                (ground[(*a) + 1][(*b) + 3] == ' ') && (ground[(*a) + 1][(*b) + 2] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2529,7 +2530,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 3] == ' ') && (ground[(*a) + 1][(*b) + 2] == ' ') && biabiroon == 1)
+                (ground[(*a) + 1][(*b) + 3] == ' ') && (ground[(*a) + 1][(*b) + 2] == ' ') && biabiroon == 1)
             {
 
                 ground[(*a) - 1][(*b) + 0] = ' ';
@@ -2548,12 +2549,12 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 3] == ' ') && (ground[(*a) + 1][(*b) + 2] == ' ')))
+                    (ground[(*a) + 1][(*b) + 3] == ' ') && (ground[(*a) + 1][(*b) + 2] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2562,8 +2563,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                  (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
+                (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2575,8 +2576,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                   (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') && biabiroon == 1)
+                (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') && biabiroon == 1)
             {
 
                 ground[(*a)][(*b) - 2] = ' ';
@@ -2597,13 +2598,13 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                      (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
+                    (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
+                    (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2612,7 +2613,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                  (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
+                (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2624,7 +2625,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                   (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') && biabiroon == 1)
+                (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') && biabiroon == 1)
             {
 
                 ground[(*a) - 1][(*b) + 0] = ' ';
@@ -2643,12 +2644,12 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                      (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
+                    (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2657,8 +2658,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
-                  (ground[(*a) + 1][(*b) - 1] == ' ') && (ground[(*a) + 1][(*b) - 2] == ' ')))
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
+                (ground[(*a) + 1][(*b) - 1] == ' ') && (ground[(*a) + 1][(*b) - 2] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2680,8 +2681,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 2][(*b) + 2] == ' ') && (ground[(*a) + 2][(*b) + 3] == ' ') &&
-                   (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                   (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') && biabiroon == 1)
+                (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
+                (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') && biabiroon == 1)
             {
                 ground[(*a) + 1][(*b) + 3] = ' ';
                 ground[(*a) + 1][(*b) + 2] = ' ';
@@ -2701,13 +2702,13 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 2][(*b) + 2] == ' ') && (ground[(*a) + 2][(*b) + 3] == ' ') &&
-                      (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                      (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
+                    (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
+                    (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2716,7 +2717,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 2][(*b) - 2] == ' ') && (ground[(*a) + 2][(*b) - 1] == ' ')))
+                (ground[(*a) + 2][(*b) - 2] == ' ') && (ground[(*a) + 2][(*b) - 1] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2728,7 +2729,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 2][(*b) - 2] == ' ') && (ground[(*a) + 2][(*b) - 1] == ' ') && biabiroon == 1)
+                (ground[(*a) + 2][(*b) - 2] == ' ') && (ground[(*a) + 2][(*b) - 1] == ' ') && biabiroon == 1)
             {
                 ground[(*a) - 1][(*b) + 1] = ' ';
                 ground[(*a) - 1][(*b) + 0] = ' ';
@@ -2746,12 +2747,12 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 2][(*b) - 2] == ' ') && (ground[(*a) + 2][(*b) - 1] == ' ')))
+                    (ground[(*a) + 2][(*b) - 2] == ' ') && (ground[(*a) + 2][(*b) - 1] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2760,8 +2761,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 0][(*b) - 1] == ' ') && (ground[(*a) + 0][(*b) - 2] == ' ')))
+                (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
+                (ground[(*a) + 0][(*b) - 1] == ' ') && (ground[(*a) + 0][(*b) - 2] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2773,8 +2774,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 0][(*b) - 1] == ' ') && (ground[(*a) + 0][(*b) - 2] == ' ') && biabiroon == 1)
+                (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
+                (ground[(*a) + 0][(*b) - 1] == ' ') && (ground[(*a) + 0][(*b) - 2] == ' ') && biabiroon == 1)
             {
                 ground[(*a) + 0][(*b) + 3] = ' ';
                 ground[(*a) + 0][(*b) + 2] = ' ';
@@ -2794,13 +2795,13 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 0][(*b) - 1] == ' ') && (ground[(*a) + 0][(*b) - 2] == ' ')))
+                    (ground[(*a) + 1][(*b) + 0] == ' ') && (ground[(*a) + 1][(*b) + 1] == ' ') &&
+                    (ground[(*a) + 0][(*b) - 1] == ' ') && (ground[(*a) + 0][(*b) - 2] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2809,7 +2810,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                  (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
@@ -2821,7 +2822,7 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             biabiroon = 1;
 
             while ((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                   (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') && biabiroon == 1)
+                (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ') && biabiroon == 1)
             {
 
                 ground[(*a) - 1][(*b) + 2] = ' ';
@@ -2840,12 +2841,12 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
 
                 (*a)++;
 
-                Sleep(*speed);
+                pt_sleep_ms(*speed);
 
                 printer(score, ground, NextShapeNum);
 
                 if (!((ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ') &&
-                      (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
+                    (ground[(*a) + 1][(*b) + 2] == ' ') && (ground[(*a) + 1][(*b) + 3] == ' ')))
                 {
                     kolanbiabiroon = 0;
                 }
@@ -2854,8 +2855,8 @@ int move(int *speed, int NextShapeNum, int ShapeNum, int *RotateStatus, char gro
             }
 
             if (!((ground[(*a) + 2][(*b) + 2] == ' ') && (ground[(*a) + 2][(*b) + 3] == ' ') &&
-                  (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
-                  (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
+                (ground[(*a) + 1][(*b) - 2] == ' ') && (ground[(*a) + 1][(*b) - 1] == ' ') &&
+                (ground[(*a) + 2][(*b) + 0] == ' ') && (ground[(*a) + 2][(*b) + 1] == ' ')))
             {
                 kolanbiabiroon = 0;
             }
